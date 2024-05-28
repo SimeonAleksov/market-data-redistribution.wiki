@@ -1,1 +1,0 @@
-# Technical Specifications for a Market Data Redistribution System
