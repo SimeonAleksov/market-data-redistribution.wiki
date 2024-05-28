@@ -12,3 +12,5 @@ Message brokering for real-time and delayed data feeds.
 
 
 ## Notes
+
+Topics should follow naming convention: `{asset_class_prefix}_{exchange}_{asset}_{delayed_live}_{source}`
