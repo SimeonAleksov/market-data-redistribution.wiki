@@ -7,3 +7,5 @@ Welcome to the market-data-redistribution wiki!
 * [Kafka integration](https://github.com/SimeonAleksov/market-data-redistribution/wiki/Kafka-infra)
 * [WebSocket streaming](https://github.com/SimeonAleksov/market-data-redistribution/wiki/WebSocket)
 * [SLAs](https://github.com/SimeonAleksov/market-data-redistribution/wiki/SLA-Metrics)
+
+![design](https://i.imgur.com/C39EGVB.png)
